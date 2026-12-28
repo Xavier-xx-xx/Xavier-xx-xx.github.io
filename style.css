@@ -56,3 +56,38 @@ img.sister-photo,img.strip-photo{display:block;width:100%;object-fit:cover;objec
 .workshop-rules h3{margin:0 0 10px}
 .workshop-rules ul{padding-left:20px;margin:0;color:var(--muted);font-size:13px;line-height:2}
 @media(max-width:620px){.workshop-grid{grid-template-columns:1fr}.character-workshop{padding:20px 16px}}
+
+
+/* Moonlit courtyard and personal creative spaces */
+.moon-garden{position:relative}.garden-scene{position:relative;overflow:hidden;padding:34px 22px 28px;border:1px solid var(--line);border-radius:30px;background:radial-gradient(ellipse at 50% 0%,rgba(192,174,255,.34),transparent 55%),linear-gradient(145deg,rgba(255,255,255,.76),rgba(237,230,255,.64));box-shadow:var(--shadow)}
+.theme-dark .garden-scene{background:radial-gradient(ellipse at 50% 0%,rgba(128,102,200,.3),transparent 55%),linear-gradient(145deg,rgba(32,27,49,.92),rgba(44,35,65,.86))}
+.garden-orbit{text-align:center;letter-spacing:18px;color:var(--purple);font-size:22px;animation:twinkle 4s ease-in-out infinite}
+.garden-center{width:min(240px,75%);margin:18px auto 26px;padding:20px;border:1px solid var(--line);border-radius:50% 50% 42% 42%;background:var(--glass);display:flex;flex-direction:column;align-items:center;gap:7px;box-shadow:0 12px 36px rgba(104,82,160,.12)}
+.garden-center span{font-size:38px}.garden-center b{font-size:17px}.garden-center small{font-size:11px;color:var(--muted)}
+.garden-rooms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.garden-rooms a{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:18px 10px;border:1px solid var(--line);border-radius:20px;background:var(--glass);text-decoration:none;transition:transform .2s,border-color .2s}
+.garden-rooms a:hover{transform:translateY(-5px);border-color:var(--purple)}
+.garden-rooms a span{font-size:28px}.garden-rooms b{font-size:13px}.garden-rooms small{font-size:11px;color:var(--muted)}
+.wish-board{max-width:760px;padding:22px;border:1px solid var(--line);border-radius:22px;background:var(--glass);box-shadow:var(--shadow)}
+.wish-board label,.studio-output label{display:block;margin-bottom:9px;font-weight:700;font-size:13px}
+.wish-board textarea,.studio-output textarea{width:100%;resize:vertical;border:1px solid var(--line);border-radius:14px;padding:13px;background:rgba(255,255,255,.6);color:var(--ink);font:inherit;line-height:1.7}
+.theme-dark .wish-board textarea,.theme-dark .studio-output textarea{background:rgba(10,8,18,.28);color:var(--ink)}
+.wish-actions,.studio-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
+.wish-actions>span,.studio-actions>span{font-size:11px;color:var(--muted)}
+.wish-list{display:grid;gap:9px;padding:0;margin:18px 0 0;list-style:none}
+.wish-list li{padding:12px 14px;border-radius:13px;background:rgba(139,114,216,.09);font-size:13px;line-height:1.7;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.wish-list button{border:0;background:transparent;color:var(--muted);cursor:pointer}
+.dream-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.dream-grid article{padding:20px;border:1px solid var(--line);border-radius:20px;background:var(--glass)}
+.dream-grid article span{font-size:10px;letter-spacing:1.5px;color:var(--purple);font-weight:800}
+.dream-grid h3{margin:9px 0 7px}.dream-grid p{font-size:13px;line-height:1.8;color:var(--muted);margin:0}
+.prompt-studio{margin:34px 0;padding:clamp(20px,4vw,32px);border:1px solid var(--line);border-radius:26px;background:var(--glass);box-shadow:var(--shadow)}
+.prompt-studio h2{margin:8px 0}.prompt-studio>p{color:var(--muted);font-size:13px;line-height:1.9}
+.studio-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0}
+.studio-controls label{font-size:12px;font-weight:700;display:grid;gap:8px}
+.studio-controls select{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--glass);color:var(--ink);font:inherit}
+.studio-output{padding:18px;border-radius:18px;background:rgba(139,114,216,.07)}
+.studio-note{font-size:11px!important}
+@keyframes twinkle{0%,100%{opacity:.65;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+@media(max-width:720px){.garden-rooms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.studio-controls,.dream-grid{grid-template-columns:1fr}.garden-scene{padding:25px 14px}.garden-rooms a{padding:15px 8px}}
