@@ -38,3 +38,21 @@ main,header,footer{position:relative;z-index:1}
 
 img.sister-photo,img.strip-photo{display:block;width:100%;object-fit:cover;object-position:top center}
 .reveal{opacity:1 !important;transform:none !important}
+
+
+/* Character Bible workshop */
+.character-workshop{margin:38px 0 30px;padding:clamp(20px,4vw,34px);border:1px solid var(--line);border-radius:28px;background:var(--glass);box-shadow:var(--shadow)}
+.character-workshop>h2{margin:0 0 10px;font-size:clamp(22px,3vw,30px)}
+.character-workshop>p{max-width:780px;color:var(--muted);line-height:1.9;font-size:14px}
+.workshop-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0}
+.workshop-card{padding:20px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.34)}
+.theme-dark .workshop-card{background:rgba(255,255,255,.035)}
+.workshop-card>span{font-size:12px;color:var(--purple);font-weight:800;letter-spacing:1px}
+.workshop-card h3{margin:8px 0;font-size:17px}
+.workshop-card p{font-size:13px;line-height:1.85;color:var(--muted);margin:0 0 12px}
+.workshop-card small{font-size:11px;color:var(--purple-dark);font-weight:700}
+.theme-dark .workshop-card small{color:#cbbaff}
+.workshop-rules{padding:20px;border-radius:18px;background:rgba(139,114,216,.07)}
+.workshop-rules h3{margin:0 0 10px}
+.workshop-rules ul{padding-left:20px;margin:0;color:var(--muted);font-size:13px;line-height:2}
+@media(max-width:620px){.workshop-grid{grid-template-columns:1fr}.character-workshop{padding:20px 16px}}
